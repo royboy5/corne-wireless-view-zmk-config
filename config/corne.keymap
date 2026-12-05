@@ -96,18 +96,18 @@
                         >;
                 };
 
-                navfn_layer {
+               navfn_layer {
 // -----------------------------------------------------------------------------------------
-// |      | MUTE|VOL- |VOL+ |BRID |BRIU |   |PSCRN|CAPS |HOME | END |PGUP |      |
-// | CTRL | F1  | F2  | F3  | F4  | F5  |   | ←   | ↓   | ↑   | →   |PGDN | DEL  |
-// |      | F6  | F7  | F8  | F9  | F10 |   |     |     |     |     | F11 | F12  |
+// |      |  1  |  2  |  3  |  4  |  5  |   |  6  |  7  |  8  |  9  |  0  |      |
+// | CTRL | F1  | F2  | F3  | F4  | F5  |   | ←   | ↓   | ↑   | →   |     | DEL  |
+// |      | F6  | F7  | F8  | F9  | F10 |   |HOME |PGDN |PGUP | END | F11 | F12  |
 //                    |     |     | SPC |   |     |     |     |
                         display-name = "NavFn";
                         bindings = <
-   &trans    &kp C_MUTE &kp C_VOL_DN &kp C_VOL_UP &kp C_BRI_DN &kp C_BRI_UP   &kp PSCRN &kp CAPS &kp HOME  &kp END   &kp PG_UP &trans
-   &kp LCTRL &kp F1     &kp F2       &kp F3       &kp F4       &kp F5         &kp LEFT  &kp DOWN &kp UP    &kp RIGHT &kp PG_DN &kp DEL
-   &trans    &kp F6     &kp F7       &kp F8       &kp F9       &kp F10        &trans    &trans   &trans    &trans    &kp F11   &kp F12
-                                     &trans       &trans       &kp SPACE      &trans    &trans   &trans
+   &trans    &kp N1 &kp N2 &kp N3 &kp N4 &kp N5     &kp N6   &kp N7    &kp N8    &kp N9    &kp N0  &trans
+   &kp LCTRL &kp F1 &kp F2 &kp F3 &kp F4 &kp F5     &kp LEFT &kp DOWN  &kp UP    &kp RIGHT &trans  &kp DEL
+   &trans    &kp F6 &kp F7 &kp F8 &kp F9 &kp F10    &kp HOME &kp PG_DN &kp PG_UP &kp END   &kp F11 &kp F12
+                           &trans &trans &kp SPACE  &trans   &trans    &trans
                         >;
                 };
 
@@ -143,16 +143,16 @@
 
                 adjust_layer {
 // -----------------------------------------------------------------------------------------
-// |      |     |     |     |     |     |   |     |     |     |     |     |      |
+// |      | MUTE|VOL- |VOL+ |BRID |BRIU |   |PSCRN|CAPS |     |     |     |      |
 // |      | BT1 | BT2 | BT3 | BT4 | BT5 |   |     |     |     |     |     |      |
 // |      |BTCLR|     |     |     |     |   |     |     |     |     |     |      |
 //                    |     |     |     |   |     |     |     |
                         display-name = "Adjust";
                         bindings = <
-   &none &none        &none        &none        &none        &none          &none &none &none &none &none &none
-   &none &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &none &none &none &none &none &none
-   &none &bt BT_CLR   &none        &none        &none        &none          &none &none &none &none &none &none
-                                   &trans       &trans       &trans         &trans &trans &trans
+   &none &kp C_MUTE   &kp C_VOL_DN &kp C_VOL_UP &kp C_BRI_DN &kp C_BRI_UP   &kp PSCRN &kp CAPS &none &none &none &none
+   &none &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &none     &none    &none &none &none &none
+   &none &bt BT_CLR   &none        &none        &none        &none          &none     &none    &none &none &none &none
+                                   &trans       &trans       &trans         &trans    &trans   &trans
                         >;
                 };
         };
